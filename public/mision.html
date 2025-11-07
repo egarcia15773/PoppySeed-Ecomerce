@@ -1,0 +1,49 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Misión</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="images/logo.png" alt="Poppy Seed logo" class="logo" />
+      <div>
+        <h1 class="site-title">Poppy Seed</h1>
+        <small class="tag">Repostería artesanal</small>
+      </div>
+    </div>
+    <nav class="nav">
+      <ul id="navList" class="nav-list">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="productos.html" class="nav-link">Productos</a></li>
+        <li><a href="promos.html" class="nav-link">Promociones</a></li>
+        <li><a href="mision.html" class="nav-link">Misión</a></li>
+        <li><a href="eventos.html" class="nav-link">Eventos realizados</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        <li><a href="#" id="cartToggle" class="nav-link">Carrito (<span id="cartCount">0</span>)</a></li>
+        <li><a href="#" id="loginBtn" class="nav-link">Login</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container"><h2>Misión</h2><p>Elaborar productos de repostería y pastelería artesanal que combinen recetas tradicionales con técnicas modernas, ofreciendo a nuestros clientes experiencias únicas de sabor y diseño, siempre con ingredientes frescos, atención personalizada y pasión por lo que hacemos.</p><h3>Visión</h3><p>Ser la empresa guatemalteca de pastelería y repostería más reconocida por su calidad, innovación y compromiso con la tradición, llevando dulzura y creatividad a cada mesa, y expandiendo nuestras creaciones dentro y fuera de Guatemala.</p><h3>Valores</h3><ul><li>Calidad</li><li>Creatividad</li><li>Compromiso</li><li>Tradición</li><li>Responsabilidad social</li><li>Trabajo en equipo</li><li>Pasión</li></ul></main>
+<!-- Login modal -->
+<div id="loginModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Login / Registro</h3>
+    <label>Usuario<input id="inputUser" placeholder="admin"></label><br>
+    <label>Correo<input id="inputEmail" placeholder="admin@poppyseed.local"></label><br>
+    <label>Contraseña<input id="inputPass" type="password" placeholder="password"></label><br>
+    <div class="modal-actions">
+      <button id="registerBtn" class="btn">Registrar</button>
+      <button id="doLoginBtn" class="btn">Login</button>
+      <button id="closeModal" class="btn secondary">Cerrar</button>
+    </div>
+    <p id="loginMsg" class="muted"></p>
+  </div>
+</div>
+<script>
+// Simple show/hide modal hooks
+document.addEventListener('click', function(e){
+  if(e.target && e.target.id === 'loginBtn'){ e.preventDefault(); document.getElementById('loginModal').classList.remove('hidden'); }
+  if(e.target && e.target.id === 'closeModal'){ document.getElementById('loginModal').classList.add('hidden'); }
+});
+</script>
+<footer class="site-footer"><div class="container"><p>&copy; Poppy Seed</p></div></footer><aside id="cartSidebar" class="cart-sidebar"><div class="cart-header"><h3>Tu carrito</h3><button id="closeCart" class="btn secondary">Cerrar</button></div><div id="cartItems" class="cart-items"></div><div class="cart-footer"><p>Total: <strong id="cartTotal">Q.0.00</strong></p><button id="checkoutBtn" class="btn">Procesar compra</button></div></aside><script src="js/main.js"></script></body></html>
